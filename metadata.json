@@ -1,0 +1,6 @@
+{
+  "name": "LeadPulse AI - Sales Outreach & CRM",
+  "description": "AI-powered B2B lead generation, automated multi-step email outreach, intelligent reply classification, and meeting booking CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
